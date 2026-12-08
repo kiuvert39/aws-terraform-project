@@ -9,3 +9,6 @@
 .env
 .env.*
 !.env.example
+
+# PHP dependencies are installed during the Docker image build.
+app/vendor/
