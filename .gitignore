@@ -1,0 +1,11 @@
+*.tfplan
+*.terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+
+# Local application secrets; commit only the example template.
+.env
+.env.*
+!.env.example
